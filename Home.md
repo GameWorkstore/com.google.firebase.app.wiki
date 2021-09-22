@@ -4,7 +4,7 @@ This package contains few changes to allow it to zip and unzip 1 large file with
 
 This file is a native support library for Linux ( Firebase/Plugins/x86_64/FirebaseCppApp-X_X_X.so ).
 
-This package requires to unzip installed on the machine to work properly.
+This package requires to unzip installed on the CI/development machine to work properly.
 
 linux:
 > sudo apt install unzip
