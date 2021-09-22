@@ -13,4 +13,5 @@ macos:
 > brew install unzip
 
 windows:
-> install Expand-Archive support to PowerShell in windows
+> install PowerShell (if not present)
+> install Expand-Archive support to PowerShell (if not present)
